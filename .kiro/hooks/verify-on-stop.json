@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Gate regression when Kiro session stops",
+      "description": "Protect GHOSTPACK paper-recovery invariants after Kiro changes",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .kiro/scripts/verify.ps1"
+      },
+      "timeout": 240
+    }
+  ]
+}
