@@ -1,0 +1,55 @@
+{
+  "protocol": "GHOSTPACK-G0C-v1",
+  "timestamp_utc": "2026-11-26T16:52:43.471804+00:00",
+  "inputs": {
+    "A": {
+      "path": "physical/A.jpg",
+      "sha256": "94d48806fffb54d2377e20cd65fa77344687df7c3313963b64912a974896c18b"
+    },
+    "B": {
+      "path": "physical/B.jpg",
+      "sha256": "00ce0acb2b0c4ad5af600348ee16d870b41f45a8a7d80b2698564c61c815bbce"
+    },
+    "manual_csv": {
+      "path": "GATE0C_MANUAL_B_EXAMPLE.csv",
+      "sha256": "51eaf7cb2c18a911265543764acb7990c1f85777979b95dbf55440651fafc2dc"
+    }
+  },
+  "expected_case": "ORD-1042-CONFLICT",
+  "actual_case": "ORD-1042-CONFLICT",
+  "same_sources": "Photos and manual transcription of their physical paper observations; operator must attest",
+  "automatic": {
+    "states": {
+      "T01": "DONE",
+      "T02": "CONFLICT",
+      "T03": "BLOCKED"
+    },
+    "status": "DISPATCH_BLOCKED",
+    "reason": "STOCK_CONFLICT",
+    "compute_only_seconds": 0.4704,
+    "operator_total_seconds": null,
+    "operator_manual_steps": null,
+    "valid_decode": true,
+    "rejected_images": []
+  },
+  "manual_B0": {
+    "states": {
+      "T01": "DONE",
+      "T02": "CONFLICT",
+      "T03": "BLOCKED"
+    },
+    "status": "DISPATCH_BLOCKED",
+    "operator_total_seconds": null,
+    "operator_manual_steps": null,
+    "operator_transcription_independently_verified": false
+  },
+  "same_outcome": true,
+  "time_comparison_valid": false,
+  "step_comparison_valid": false,
+  "time_reduction_percent": null,
+  "step_reduction_percent": null,
+  "integrated_competitor_B1": "NOT_RUN",
+  "physical_origin_independently_verified": false,
+  "competitive_advantage_proven": false,
+  "passed": true
+}

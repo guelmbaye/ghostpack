@@ -1,0 +1,95 @@
+{
+  "test_type": "Supplied paper-camera photos scanned with patched Gate0P reference",
+  "case": "ORD-1042-CONFLICT",
+  "scenarios": {
+    "AB_conflict": {
+      "passed": true,
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "received_pages": [
+        "A",
+        "B"
+      ],
+      "checks": {
+        "expected_states_match": true,
+        "status_blocked": true,
+        "no_rejected_images": true,
+        "expected_case_match": true,
+        "integrity_hash_match_only": true
+      }
+    },
+    "ABB_duplicate": {
+      "passed": true,
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "received_pages": [
+        "A",
+        "B"
+      ],
+      "checks": {
+        "expected_states_match": true,
+        "status_blocked": true,
+        "no_rejected_images": true,
+        "expected_case_match": true,
+        "integrity_hash_match_only": true
+      }
+    },
+    "AC_missing_marked_page": {
+      "passed": true,
+      "states": {
+        "T01": "DONE",
+        "T02": "UNKNOWN_MISSING",
+        "T03": "UNKNOWN_MISSING"
+      },
+      "received_pages": [
+        "A",
+        "C"
+      ],
+      "checks": {
+        "expected_states_match": true,
+        "status_blocked": true,
+        "no_rejected_images": true,
+        "expected_case_match": true,
+        "integrity_hash_match_only": true
+      }
+    },
+    "ABC_complete": {
+      "passed": true,
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "received_pages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "checks": {
+        "expected_states_match": true,
+        "status_blocked": true,
+        "no_rejected_images": true,
+        "expected_case_match": true,
+        "integrity_hash_match_only": true
+      }
+    }
+  },
+  "all_protocol_scenarios_passed": true,
+  "unit_tests": "30 passed, 0 failed",
+  "photo_origin": "User-supplied photographs, independently authenticated provenance unavailable",
+  "offline_independently_verified": false,
+  "competitor_integrated_benchmark": "NOT_RUN",
+  "speed_advantage_proven": false,
+  "ready_for_gate1": false,
+  "input_sha256": {
+    "A.jpg": "94d48806fffb54d2377e20cd65fa77344687df7c3313963b64912a974896c18b",
+    "B.jpg": "00ce0acb2b0c4ad5af600348ee16d870b41f45a8a7d80b2698564c61c815bbce",
+    "C.jpg": "5494e52bd23fd06b2ea7504b7e5123fe831383ba416e4aa5c7d9ab9ebf49a028"
+  }
+}

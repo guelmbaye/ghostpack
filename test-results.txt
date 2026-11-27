@@ -1,0 +1,9 @@
+test_independent_baseline_comparison (test_physical_gate.Gate0P.test_independent_baseline_comparison) ... ok
+test_synthetic_B_photos_still_not_physical_proof (test_physical_gate.Gate0P.test_synthetic_B_photos_still_not_physical_proof) ... ok
+test_two_photos_only_incomplete_protocol (test_physical_gate.Gate0P.test_two_photos_only_incomplete_protocol) ... ok
+test_wrong_case_detected (test_physical_gate.Gate0P.test_wrong_case_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 9.708s
+
+OK

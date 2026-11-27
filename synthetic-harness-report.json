@@ -1,0 +1,197 @@
+{
+  "protocol": "GHOSTPACK-G0P-v1",
+  "created_utc": "2026-11-25T15:55:20.686150+00:00",
+  "capture_source": "SYNTHETIC",
+  "operator_offline_attestation": false,
+  "offline_independently_verified": false,
+  "inputs": {
+    "A": {
+      "file": "shipment/B/filled_synthetic/A.png",
+      "sha256": "5ed19eb2804352a56ac984d448b0814abaa96bb450df0291d666fb695a7b17b7",
+      "bytes": 54222,
+      "pixels": [
+        1240,
+        1754
+      ]
+    },
+    "B": {
+      "file": "shipment/B/filled_synthetic/B.png",
+      "sha256": "c57916fec73ee8faa674870e66dd7e3bc37b8833befbdeec6f6b88ff3a038221",
+      "bytes": 55828,
+      "pixels": [
+        1240,
+        1754
+      ]
+    },
+    "C": {
+      "file": "shipment/B/filled_synthetic/C.png",
+      "sha256": "48065809c6138f9a121f3287034f1524282855ef1489bebe6b5c9c561d7c38f8",
+      "bytes": 51190,
+      "pixels": [
+        1240,
+        1754
+      ]
+    }
+  },
+  "expected_case": "ORD-1042-CONFLICT",
+  "scenarios": {
+    "AB_conflict": {
+      "label": "AB_conflict",
+      "input_files": [
+        "shipment/B/filled_synthetic/A.png",
+        "shipment/B/filled_synthetic/B.png"
+      ],
+      "elapsed_compute_seconds": 0.4133,
+      "status": "DISPATCH_BLOCKED",
+      "reason": "STOCK_CONFLICT",
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "case": "ORD-1042-CONFLICT",
+      "received_pages": [
+        "A",
+        "B"
+      ],
+      "missing_pages": [
+        "C"
+      ],
+      "rejected_images": [],
+      "integrity": "HASH_MATCH_NOT_AUTHENTICATED",
+      "checks": {
+        "expected_states_match": true,
+        "status_blocked": true,
+        "no_rejected_images": true,
+        "expected_case_match": true,
+        "integrity_hash_match_only": true
+      },
+      "passed": true
+    },
+    "ABB_duplicate": {
+      "label": "ABB_duplicate",
+      "input_files": [
+        "shipment/B/filled_synthetic/A.png",
+        "shipment/B/filled_synthetic/B.png",
+        "shipment/B/filled_synthetic/B.png"
+      ],
+      "elapsed_compute_seconds": 0.662,
+      "status": "DISPATCH_BLOCKED",
+      "reason": "STOCK_CONFLICT",
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "case": "ORD-1042-CONFLICT",
+      "received_pages": [
+        "A",
+        "B"
+      ],
+      "missing_pages": [
+        "C"
+      ],
+      "rejected_images": [],
+      "integrity": "HASH_MATCH_NOT_AUTHENTICATED",
+      "checks": {
+        "expected_states_match": true,
+        "status_blocked": true,
+        "no_rejected_images": true,
+        "expected_case_match": true,
+        "integrity_hash_match_only": true
+      },
+      "passed": true
+    },
+    "AC_missing_marked_page": {
+      "label": "AC_missing_marked_page",
+      "input_files": [
+        "shipment/B/filled_synthetic/A.png",
+        "shipment/B/filled_synthetic/C.png"
+      ],
+      "elapsed_compute_seconds": 0.4576,
+      "status": "DISPATCH_BLOCKED",
+      "reason": "MISSING_PAPER_OBSERVATION",
+      "states": {
+        "T01": "DONE",
+        "T02": "UNKNOWN_MISSING",
+        "T03": "UNKNOWN_MISSING"
+      },
+      "case": "ORD-1042-CONFLICT",
+      "received_pages": [
+        "A",
+        "C"
+      ],
+      "missing_pages": [
+        "B"
+      ],
+      "rejected_images": [],
+      "integrity": "HASH_MATCH_NOT_AUTHENTICATED",
+      "checks": {
+        "expected_states_match": true,
+        "status_blocked": true,
+        "no_rejected_images": true,
+        "expected_case_match": true,
+        "integrity_hash_match_only": true
+      },
+      "passed": true
+    },
+    "ABC_complete": {
+      "label": "ABC_complete",
+      "input_files": [
+        "shipment/B/filled_synthetic/A.png",
+        "shipment/B/filled_synthetic/B.png",
+        "shipment/B/filled_synthetic/C.png"
+      ],
+      "elapsed_compute_seconds": 0.6705,
+      "status": "DISPATCH_BLOCKED",
+      "reason": "STOCK_CONFLICT",
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "case": "ORD-1042-CONFLICT",
+      "received_pages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "missing_pages": [],
+      "rejected_images": [],
+      "integrity": "HASH_MATCH_NOT_AUTHENTICATED",
+      "checks": {
+        "expected_states_match": true,
+        "status_blocked": true,
+        "no_rejected_images": true,
+        "expected_case_match": true,
+        "integrity_hash_match_only": true
+      },
+      "passed": true
+    }
+  },
+  "baseline": {
+    "status": "RULES_ORACLE_PARITY_ONLY",
+    "file": "manual_baseline/B.csv",
+    "sha256": "51eaf7cb2c18a911265543764acb7990c1f85777979b95dbf55440651fafc2dc",
+    "states": {
+      "T01": "DONE",
+      "T02": "CONFLICT",
+      "T03": "BLOCKED"
+    },
+    "matches_AB": true,
+    "time_comparison_performed": false,
+    "observed_manually_transcribed": "UNVERIFIED_BY_RUNNER"
+  },
+  "speed_advantage_proven": false,
+  "competitor_integrated_benchmark": "NOT_RUN",
+  "independent_human_comprehension": "NOT_RUN",
+  "physical_validation": "NOT_RUN",
+  "ready_for_gate1": false,
+  "warnings": [
+    "Do not use this prototype to authorize real shipments.",
+    "SHA-256 is not an authenticated signature.",
+    "Compute time excludes photographing, collecting, installing and correcting scans.",
+    "Synthetic fixtures cannot establish physical paper-camera reliability."
+  ],
+  "all_protocol_scenarios_passed": true
+}

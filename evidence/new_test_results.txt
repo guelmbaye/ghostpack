@@ -1,0 +1,13 @@
+test_01_human_conflict_is_blocked (test_human_gate.Gate0Human.test_01_human_conflict_is_blocked) ... ok
+test_02_aba_recovers_to_original (test_human_gate.Gate0Human.test_02_aba_recovers_to_original) ... ok
+test_03_recovery_cannot_access_generator (test_human_gate.Gate0Human.test_03_recovery_cannot_access_generator) ... ok
+test_04_incomplete_paper_refuses_to_guess (test_human_gate.Gate0Human.test_04_incomplete_paper_refuses_to_guess) ... ok
+test_05_single_page_does_not_count_as_reconstruction (test_human_gate.Gate0Human.test_05_single_page_does_not_count_as_reconstruction) ... ok
+test_06_all_two_of_three_rebuild_model (test_human_gate.Gate0Human.test_06_all_two_of_three_rebuild_model) ... ok
+test_07_cross_case_page_mix_rejected (test_human_gate.Gate0Human.test_07_cross_case_page_mix_rejected) ... ok
+test_08_all_81_decisions_match_independent_oracle (test_human_gate.Gate0Human.test_08_all_81_decisions_match_independent_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.767s
+
+OK

@@ -1,0 +1,40 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Frontend / build
+node_modules/
+dist/
+build/
+
+# Photographs and private data
+physical/
+physical_clean/
+physical*/
+private/
+uploads/
+
+# Local logs
+*.log
+
+# Generated local evidence
+/evidence/physical*.json
+/evidence/physical*.jpg
+/evidence/physical*.png
+/evidence/case-B.json
+/evidence/gate0c-B0.json
+
+# OS
+.DS_Store
+
+# Local backup
+*.before-*.py

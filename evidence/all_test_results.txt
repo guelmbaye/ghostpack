@@ -1,0 +1,25 @@
+test_01_optical_conflict (test_gate0_legacy.Gate0.test_01_optical_conflict) ... ok
+test_02_all_two_of_three (test_gate0_legacy.Gate0.test_02_all_two_of_three) ... ok
+test_03_lost_mark_is_unknown (test_gate0_legacy.Gate0.test_03_lost_mark_is_unknown) ... ok
+test_04_single_fragment_fails (test_gate0_legacy.Gate0.test_04_single_fragment_fails) ... ok
+test_05_order_and_duplicates (test_gate0_legacy.Gate0.test_05_order_and_duplicates) ... ok
+test_06_conflicting_duplicates (test_gate0_legacy.Gate0.test_06_conflicting_duplicates) ... ok
+test_07_blank_and_double_mark (test_gate0_legacy.Gate0.test_07_blank_and_double_mark) ... ok
+test_08_valid_chain (test_gate0_legacy.Gate0.test_08_valid_chain) ... ok
+test_09_mixed_kits (test_gate0_legacy.Gate0.test_09_mixed_kits) ... ok
+test_10_tampered_qr (test_gate0_legacy.Gate0.test_10_tampered_qr) ... ok
+test_11_synthetic_perspective (test_gate0_legacy.Gate0.test_11_synthetic_perspective) ... ok
+test_12_corrupt_reconstructed_model (test_gate0_legacy.Gate0.test_12_corrupt_reconstructed_model) ... ok
+test_01_human_conflict_is_blocked (test_human_gate.Gate0Human.test_01_human_conflict_is_blocked) ... ok
+test_02_aba_recovers_to_original (test_human_gate.Gate0Human.test_02_aba_recovers_to_original) ... ok
+test_03_recovery_cannot_access_generator (test_human_gate.Gate0Human.test_03_recovery_cannot_access_generator) ... ok
+test_04_incomplete_paper_refuses_to_guess (test_human_gate.Gate0Human.test_04_incomplete_paper_refuses_to_guess) ... ok
+test_05_single_page_does_not_count_as_reconstruction (test_human_gate.Gate0Human.test_05_single_page_does_not_count_as_reconstruction) ... ok
+test_06_all_two_of_three_rebuild_model (test_human_gate.Gate0Human.test_06_all_two_of_three_rebuild_model) ... ok
+test_07_cross_case_page_mix_rejected (test_human_gate.Gate0Human.test_07_cross_case_page_mix_rejected) ... ok
+test_08_all_81_decisions_match_independent_oracle (test_human_gate.Gate0Human.test_08_all_81_decisions_match_independent_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 7.238s
+
+OK

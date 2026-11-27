@@ -1,0 +1,52 @@
+{
+  "scenario": "shipment-human-gate",
+  "oracle_cases": 81,
+  "oracle_disagreements": 0,
+  "optical_cases": {
+    "A": {
+      "status": "DISPATCH_ALLOWED",
+      "reason": "VERIFIED_CHAIN",
+      "states": {
+        "T01": "DONE",
+        "T02": "DONE",
+        "T03": "DONE"
+      },
+      "passed": true
+    },
+    "B": {
+      "status": "DISPATCH_BLOCKED",
+      "reason": "STOCK_CONFLICT",
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "passed": true
+    },
+    "A_prime": {
+      "status": "DISPATCH_ALLOWED",
+      "reason": "VERIFIED_CHAIN",
+      "states": {
+        "T01": "DONE",
+        "T02": "DONE",
+        "T03": "DONE"
+      },
+      "passed": true
+    }
+  },
+  "lost_marked_page": {
+    "states": {
+      "T01": "DONE",
+      "T02": "UNKNOWN_MISSING",
+      "T03": "UNKNOWN_MISSING"
+    },
+    "status": "DISPATCH_BLOCKED"
+  },
+  "single_page_refused": true,
+  "errors": [],
+  "passed": true,
+  "competitor_integrated_benchmark": "NOT_RUN",
+  "physical_camera_validation": "NOT_RUN",
+  "comprehension_user_test": "NOT_RUN",
+  "competitive_advantage_proven": false
+}

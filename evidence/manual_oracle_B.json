@@ -1,0 +1,9 @@
+{
+  "states": {
+    "T01": "DONE",
+    "T02": "CONFLICT",
+    "T03": "BLOCKED"
+  },
+  "dispatch_allowed": false,
+  "baseline": "Manual transcription + independent rules oracle"
+}

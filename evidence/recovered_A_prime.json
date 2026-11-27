@@ -1,0 +1,106 @@
+{
+  "case": "ORD-1042-RESTORED",
+  "status": "DISPATCH_ALLOWED",
+  "reason": "VERIFIED_CHAIN",
+  "states": {
+    "T01": "DONE",
+    "T02": "DONE",
+    "T03": "DONE"
+  },
+  "source_pages": [
+    "A",
+    "B"
+  ],
+  "missing_pages": [
+    "C"
+  ],
+  "integrity": "HASH_MATCH_NOT_AUTHENTICATED",
+  "reference_output": {
+    "manifest": {
+      "case": "ORD-1042-RESTORED",
+      "pages": {
+        "A": [
+          "T01",
+          "T02"
+        ],
+        "B": [
+          "T02",
+          "T03"
+        ],
+        "C": []
+      },
+      "scenario": "SHIPMENT_OUTAGE",
+      "tasks": [
+        {
+          "deps": [],
+          "id": "T01",
+          "label": "Order packed"
+        },
+        {
+          "deps": [
+            "T01"
+          ],
+          "id": "T02",
+          "label": "Stock available"
+        },
+        {
+          "deps": [
+            "T02"
+          ],
+          "id": "T03",
+          "label": "Dispatch approved"
+        }
+      ],
+      "v": 1,
+      "warning": "Training simulation only. No real shipments may be released by this prototype."
+    },
+    "sha256": "a39826c0c0cf91933f27a4b90680c75672d51227deb5e32b6c948efb206a6aae",
+    "received_pages": [
+      "A",
+      "B"
+    ],
+    "missing_pages": [
+      "C"
+    ],
+    "rejected_images": [],
+    "states": {
+      "T01": {
+        "state": "DONE",
+        "observations": {
+          "A": [
+            "YES"
+          ]
+        },
+        "dependencies": {}
+      },
+      "T02": {
+        "state": "DONE",
+        "observations": {
+          "A": [
+            "YES"
+          ],
+          "B": [
+            "YES"
+          ]
+        },
+        "dependencies": {
+          "T01": "DONE"
+        }
+      },
+      "T03": {
+        "state": "DONE",
+        "observations": {
+          "B": [
+            "YES"
+          ]
+        },
+        "dependencies": {
+          "T02": "DONE"
+        }
+      }
+    },
+    "authorization": true,
+    "integrity": "HASH_MATCH_NOT_AUTHENTICATED"
+  },
+  "warning": "Synthetic training proof; no real dispatch authorization."
+}
