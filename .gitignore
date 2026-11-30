@@ -38,3 +38,24 @@ uploads/
 
 # Local backup
 *.before-*.py
+
+# Private working files
+/internal/
+/local-only/
+/submission-drafts/
+
+# Virtual environment backups
+.venv.old/
+.venv.bak/
+
+# Credentials and keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# IDE and OS
+.vscode/
+.idea/
+Thumbs.db
