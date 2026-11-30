@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GHOSTPACK — Paper → Proof</title>
+  <!-- All assets served locally; no CDN dependency -->
+  <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+<body>
+
+<!-- ── Header ─────────────────────────────────────────────────────────────── -->
+<header class="app-header" role="banner">
+  <div class="logo">
+    <span class="ghost-sm" aria-hidden="true">👻</span>
+    <div>
+      <div class="logo-name">GHOSTPACK</div>
+      <div class="logo-tag">PAPER → PROOF</div>
+    </div>
+  </div>
+  <span id="offline-pill" class="offline-pill" aria-live="polite">◉ Demo server</span>
+</header>
+
+<main>
+
+  <!-- ── Persistent demo warning ──────────────────────────────────────────── -->
+  <div class="demo-warning" role="alert" aria-atomic="true">
+    ⚠ Training simulation — not a real dispatch authorization
+  </div>
+
+  <!-- ── Hero ─────────────────────────────────────────────────────────────── -->
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">When the system goes dark,<br><span>the paper remembers.</span></h1>
+    <p>GHOSTPACK recovers paper-form decisions during outages — holding conflicting records for review, never guessing.</p>
+    <a class="hero-cta" href="#upload-section" aria-label="Go to upload section">↓ Upload your own pages</a>
+  </section>
+
+  <!-- ── Scenario card — loaded by JS on first paint ──────────────────────── -->
+  <section aria-label="Preloaded recovery scenario" aria-describedby="sample-label">
+    <div id="sample-label" class="sample-label">
+      <span class="sample-pill">📋 Preloaded sample</span>
+      <span>Synthetic training kit — not your scan</span>
+    </div>
+    <div id="scenario-card" class="scenario-card conflict" aria-live="polite" aria-atomic="true">
+      <!-- JS renders conflict result here on page load -->
+      <div style="text-align:center;padding:24px;color:var(--text-muted);">Loading demo…</div>
+    </div>
+  </section>
+
+  <!-- ── Upload panel ──────────────────────────────────────────────────────── -->
+  <section class="upload-panel" aria-labelledby="upload-title" id="upload-section">
+    <div class="upload-header">
+      <h2 id="upload-title">Scan your own pages</h2>
+      <span class="upload-badge">Your upload</span>
+    </div>
+    <p class="sub">Drop 2–3 JPEG or PNG scans of a GHOSTPACK kit — pages A, B and optionally C. Max 10 MB each.</p>
+    <p class="kit-link-row">
+      Don't have a kit?
+      <a href="/api/kit/blank.zip" class="kit-link" download aria-label="Download printable blank kit (3 PNG pages, ZIP)">
+        📄 Download blank printable kit
+      </a>
+      <span class="kit-link-note">— print at A4/Letter, all four corner squares must be visible</span>
+    </p>
+
+    <div id="dropzone" class="dropzone" role="button" tabindex="0"
+         aria-label="Click or drag images here to upload GHOSTPACK pages">
+      <div class="ghost-drag" aria-hidden="true">👻</div>
+      <p class="dz-hint"><strong>Click to browse</strong> or drag &amp; drop images here</p>
+    </div>
+    <input id="file-input" type="file" accept="image/png,image/jpeg" multiple aria-label="Choose image files" />
+
+    <div id="preview-list" class="preview-list" aria-label="Selected images" role="list"></div>
+
+    <div class="cta-row" style="margin-top:14px;">
+      <button id="upload-btn" class="btn btn-primary" disabled
+              aria-label="Scan uploaded images and recover case">
+        🔍 Scan &amp; recover
+      </button>
+    </div>
+
+    <div id="spinner" class="spinner" role="status" aria-label="Scanning in progress"></div>
+    <div id="error-box" class="error-box" role="alert" aria-atomic="true"></div>
+
+    <!-- ── Upload result ─────────────────────────────────────────────────── -->
+    <section id="result-section" class="result-section" aria-labelledby="result-title" aria-live="polite">
+      <div id="result-banner" class="result-banner blocked">
+        <div id="result-title" class="result-title"></div>
+        <div id="result-reason" class="result-reason"></div>
+      </div>
+      <div id="result-obs" aria-label="Page observations"></div>
+      <div id="result-stages" aria-label="Workflow stages"></div>
+
+      <div class="demo-warning" aria-live="polite" id="result-warning"></div>
+
+      <!-- Tech panel -->
+      <div class="tech-panel">
+        <button class="tech-toggle" id="tech-toggle"
+                aria-expanded="false" aria-controls="tech-content">
+          ▶ Technical details (pages, digest, raw states)
+        </button>
+        <div id="tech-content" class="tech-content" role="region" aria-label="Technical recovery details">
+          <pre id="tech-pre"></pre>
+          <p style="color:var(--text-muted);font-size:.72rem;margin-top:8px;">
+            HASH_MATCH_NOT_AUTHENTICATED: the SHA-256 digest confirms content consistency only —
+            it is not a cryptographic signature or tamper-proof authorization.
+          </p>
+        </div>
+      </div>
+    </section>
+  </section>
+
+</main>
+
+<!-- ── Ghost guide ───────────────────────────────────────────────────────────── -->
+<div id="ghost-guide" class="ghost-guide" tabindex="0"
+     aria-label="Ghost guide — hover for hints" role="complementary">
+  👻
+</div>
+<div id="ghost-tooltip" class="ghost-tooltip" aria-hidden="true" role="tooltip">
+  <p>Upload 2–3 paper pages of the same kit — Page A, B, and optionally C.</p>
+</div>
+
+<script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,4 +1,10 @@
+# Gate 0 core (unchanged from pre-Gate-1 baseline)
 numpy==2.3.5
 opencv-python==4.13.0.92
 Pillow==12.3.0
 qrcode==8.2
+
+# Gate 1 — Kiro-built web layer
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20

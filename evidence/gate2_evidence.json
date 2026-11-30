@@ -1,0 +1,42 @@
+{
+  "gate2_evidence_summary": {
+    "note": "Anonymised run evidence. No personal photos, secrets or machine paths.",
+    "tests": {
+      "ran": 58,
+      "passed": 58,
+      "suites": [
+        "37 optical core",
+        "8 http contract",
+        "13 upload hardening"
+      ]
+    },
+    "health": {
+      "status": "ok",
+      "demo_only": true
+    },
+    "conflict": {
+      "case": "ORD-1042-CONFLICT",
+      "status": "DISPATCH_BLOCKED",
+      "reason": "STOCK_CONFLICT",
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "demo_only": true,
+      "integrity": "HASH_MATCH_NOT_AUTHENTICATED"
+    },
+    "clean": {
+      "case": "ORD-1043-CLEAN",
+      "status": "DISPATCH_ALLOWED",
+      "reason": "VERIFIED_CHAIN",
+      "states": {
+        "T01": "DONE",
+        "T02": "DONE",
+        "T03": "DONE"
+      },
+      "demo_only": true,
+      "integrity": "HASH_MATCH_NOT_AUTHENTICATED"
+    }
+  }
+}

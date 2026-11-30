@@ -1,0 +1,9 @@
+# Docker production requirements — identical to requirements.txt except
+# opencv-python is replaced by opencv-python-headless (no libGL display server needed).
+numpy==2.3.5
+opencv-python-headless==4.13.0.92
+Pillow==12.3.0
+qrcode==8.2
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20

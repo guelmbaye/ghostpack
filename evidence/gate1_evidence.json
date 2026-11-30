@@ -1,0 +1,65 @@
+{
+  "gate1_evidence_summary": {
+    "note": "Anonymised run evidence. No personal photos, secrets or machine paths.",
+    "baseline_tests": {
+      "ran": 37,
+      "passed": 37
+    },
+    "http_contract_tests": {
+      "ran": 8,
+      "passed": 8
+    },
+    "total_tests": {
+      "ran": 45,
+      "passed": 45
+    },
+    "health": {
+      "status": "ok",
+      "demo_only": true
+    },
+    "demo_conflict": {
+      "case": "ORD-1042-CONFLICT",
+      "status": "DISPATCH_BLOCKED",
+      "reason": "STOCK_CONFLICT",
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "source_pages": [
+        "A",
+        "B"
+      ],
+      "missing_pages": [
+        "C"
+      ],
+      "demo_only": true
+    },
+    "demo_clean": {
+      "case": "ORD-1043-CLEAN",
+      "status": "DISPATCH_ALLOWED",
+      "reason": "VERIFIED_CHAIN",
+      "states": {
+        "T01": "DONE",
+        "T02": "DONE",
+        "T03": "DONE"
+      },
+      "source_pages": [
+        "A",
+        "B"
+      ],
+      "missing_pages": [
+        "C"
+      ],
+      "demo_only": true
+    },
+    "observations_T02_conflict": {
+      "A": [
+        "YES"
+      ],
+      "B": [
+        "NO"
+      ]
+    }
+  }
+}
