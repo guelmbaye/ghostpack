@@ -1,0 +1,119 @@
+﻿.\.venv\Scripts\python.exe : test_clean_case_authorized_in_training_only 
+(qa.test_http_contract.Contract.test_clean_case_authorized_in_training_only) ... ok
+Au caractère Ligne:1 : 91
++ ... 0.1:8766' ; .\.venv\Scripts\python.exe -m unittest discover -s . -p " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_clean_case...ng_only) ... ok:String) [], Rem 
+   oteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_conflict_is_human_readable_and_blocked 
+(qa.test_http_contract.Contract.test_conflict_is_human_readable_and_blocked) ... ok
+test_corrupt_file_rejected (qa.test_http_contract.Contract.test_corrupt_file_rejected) ... ok
+test_health (qa.test_http_contract.Contract.test_health) ... ok
+test_mixed_case_rejected (qa.test_http_contract.Contract.test_mixed_case_rejected) ... ok
+test_one_page_rejected (qa.test_http_contract.Contract.test_one_page_rejected) ... ok
+test_upload_clean_and_missing_page 
+(qa.test_http_contract.Contract.test_upload_clean_and_missing_page) ... ok
+test_upload_real_engine_conflict 
+(qa.test_http_contract.Contract.test_upload_real_engine_conflict) ... ok
+test_clean_demo_unaffected 
+(qa.test_upload_hardening.UploadHardeningTests.test_clean_demo_unaffected) ... ok
+test_conflict_demo_unaffected 
+(qa.test_upload_hardening.UploadHardeningTests.test_conflict_demo_unaffected) ... ok
+test_duplicate_pages_idempotent_blocked 
+(qa.test_upload_hardening.UploadHardeningTests.test_duplicate_pages_idempotent_blocked)
+Same page A twice from conflict kit ù must still block, not authorise. ... ok
+test_empty_file_rejected 
+(qa.test_upload_hardening.UploadHardeningTests.test_empty_file_rejected) ... ok
+test_four_files_rejected 
+(qa.test_upload_hardening.UploadHardeningTests.test_four_files_rejected) ... ok
+test_hash_match_not_authenticated_label_present 
+(qa.test_upload_hardening.UploadHardeningTests.test_hash_match_not_authenticated_label_present)
+Successful recovery must label digest as HASH_MATCH_NOT_AUTHENTICATED, not 'authenticated'. 
+... ok
+test_no_authorization_true_in_error_responses 
+(qa.test_upload_hardening.UploadHardeningTests.test_no_authorization_true_in_error_responses)
+Error responses must never carry authorization:true. ... ok
+test_no_filesystem_path_in_error_message 
+(qa.test_upload_hardening.UploadHardeningTests.test_no_filesystem_path_in_error_message)
+Error messages must not expose absolute filesystem paths. ... ok
+test_non_image_text_file_rejected 
+(qa.test_upload_hardening.UploadHardeningTests.test_non_image_text_file_rejected)
+A .txt file sent with image/png mime must be rejected after decode check. ... ok
+test_oversize_single_file_rejected 
+(qa.test_upload_hardening.UploadHardeningTests.test_oversize_single_file_rejected)
+11 MB of valid-looking PNG header + garbage body. ... ok
+test_truncated_png_rejected 
+(qa.test_upload_hardening.UploadHardeningTests.test_truncated_png_rejected)
+Valid PNG header, truncated IDAT. ... ok
+test_valid_png_but_bad_qr_rejected 
+(qa.test_upload_hardening.UploadHardeningTests.test_valid_png_but_bad_qr_rejected)
+Valid PNG image decoding passes PIL verify but should fail QR scan in core. ... ok
+test_zero_files_rejected 
+(qa.test_upload_hardening.UploadHardeningTests.test_zero_files_rejected) ... ok
+test_01_optical_conflict (test_gate0_legacy.Gate0.test_01_optical_conflict) ... ok
+test_02_all_two_of_three (test_gate0_legacy.Gate0.test_02_all_two_of_three) ... ok
+test_03_lost_mark_is_unknown (test_gate0_legacy.Gate0.test_03_lost_mark_is_unknown) ... ok
+test_04_single_fragment_fails (test_gate0_legacy.Gate0.test_04_single_fragment_fails) ... ok
+test_05_order_and_duplicates (test_gate0_legacy.Gate0.test_05_order_and_duplicates) ... ok
+test_06_conflicting_duplicates (test_gate0_legacy.Gate0.test_06_conflicting_duplicates) ... ok
+test_07_blank_and_double_mark (test_gate0_legacy.Gate0.test_07_blank_and_double_mark) ... ok
+test_08_valid_chain (test_gate0_legacy.Gate0.test_08_valid_chain) ... ok
+test_09_mixed_kits (test_gate0_legacy.Gate0.test_09_mixed_kits) ... ok
+test_10_tampered_qr (test_gate0_legacy.Gate0.test_10_tampered_qr) ... ok
+test_11_synthetic_perspective (test_gate0_legacy.Gate0.test_11_synthetic_perspective) ... ok
+test_12_corrupt_reconstructed_model 
+(test_gate0_legacy.Gate0.test_12_corrupt_reconstructed_model) ... ok
+test_conflict_same_outcome_but_not_competitive_advantage (test_gate0c_compare.Gate0CComparison.
+test_conflict_same_outcome_but_not_competitive_advantage) ... ok
+test_new_clean_kit_synthetic_round_trip 
+(test_gate0c_compare.Gate0CComparison.test_new_clean_kit_synthetic_round_trip) ... ok
+test_positive_benchmark_parity 
+(test_gate0c_compare.Gate0CComparison.test_positive_benchmark_parity) ... ok
+test_timing_calculates_but_does_not_claim_competitor_win (test_gate0c_compare.Gate0CComparison.
+test_timing_calculates_but_does_not_claim_competitor_win) ... ok
+test_wrong_case_rejected (test_gate0c_compare.Gate0CComparison.test_wrong_case_rejected) ... ok
+test_wrong_manual_observations_flag_disagreement 
+(test_gate0c_compare.Gate0CComparison.test_wrong_manual_observations_flag_disagreement) ... ok
+test_zero_time_refused (test_gate0c_compare.Gate0CComparison.test_zero_time_refused) ... ok
+test_01_human_conflict_is_blocked 
+(test_human_gate.Gate0Human.test_01_human_conflict_is_blocked) ... ok
+test_02_aba_recovers_to_original (test_human_gate.Gate0Human.test_02_aba_recovers_to_original) 
+... ok
+test_03_recovery_cannot_access_generator 
+(test_human_gate.Gate0Human.test_03_recovery_cannot_access_generator) ... ok
+test_04_incomplete_paper_refuses_to_guess 
+(test_human_gate.Gate0Human.test_04_incomplete_paper_refuses_to_guess) ... ok
+test_05_single_page_does_not_count_as_reconstruction 
+(test_human_gate.Gate0Human.test_05_single_page_does_not_count_as_reconstruction) ... ok
+test_06_all_two_of_three_rebuild_model 
+(test_human_gate.Gate0Human.test_06_all_two_of_three_rebuild_model) ... ok
+test_07_cross_case_page_mix_rejected 
+(test_human_gate.Gate0Human.test_07_cross_case_page_mix_rejected) ... ok
+test_08_all_81_decisions_match_independent_oracle 
+(test_human_gate.Gate0Human.test_08_all_81_decisions_match_independent_oracle) ... ok
+test_double_checkbox_does_not_authorize 
+(test_optical_fix.OpticalMarkFix.test_double_checkbox_does_not_authorize) ... ok
+test_empty_checkbox_is_not_positive 
+(test_optical_fix.OpticalMarkFix.test_empty_checkbox_is_not_positive) ... ok
+test_original_camera_photos_when_available 
+(test_optical_fix.OpticalMarkFix.test_original_camera_photos_when_available) ... ok
+test_parity_page_text_does_not_count_as_a_decision 
+(test_optical_fix.OpticalMarkFix.test_parity_page_text_does_not_count_as_a_decision) ... ok
+test_sparse_noise_is_not_an_action 
+(test_optical_fix.OpticalMarkFix.test_sparse_noise_is_not_an_action) ... ok
+test_thin_pen_checks_are_not_discarded 
+(test_optical_fix.OpticalMarkFix.test_thin_pen_checks_are_not_discarded) ... ok
+test_independent_baseline_comparison 
+(test_physical_gate.Gate0P.test_independent_baseline_comparison) ... ok
+test_synthetic_B_photos_still_not_physical_proof 
+(test_physical_gate.Gate0P.test_synthetic_B_photos_still_not_physical_proof) ... ok
+test_two_photos_only_incomplete_protocol 
+(test_physical_gate.Gate0P.test_two_photos_only_incomplete_protocol) ... ok
+test_wrong_case_detected (test_physical_gate.Gate0P.test_wrong_case_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 58 tests in 140.253s
+
+OK

@@ -1,0 +1,48 @@
+{
+  "gate2b_evidence": {
+    "note": "Anonymised run evidence. No personal photos, secrets or machine paths.",
+    "captured_local": "2026-11-30T12:52:38.815030Z",
+    "tests": {
+      "ran": 58,
+      "passed": 58,
+      "suites": [
+        "37 optical core",
+        "8 http contract",
+        "13 upload hardening"
+      ]
+    },
+    "smoke_localhost": "GHOSTPACK public smoke: http://127.0.0.1:8766\n  UI: PASS\n  health: PASS\n  conflict: PASS\n  clean: PASS\nPASS \u2014 read-only public smoke check (not a security audit)",
+    "smoke_exit": 0,
+    "preflight": "GHOSTPACK Git preflight: C:\\Projects\\ghostpack_human_gate\nPASS \u2014 basic tracked-file checks; perform manual secret review before pushing",
+    "preflight_exit": 0,
+    "health": {
+      "status": "ok",
+      "demo_only": true
+    },
+    "conflict": {
+      "case": "ORD-1042-CONFLICT",
+      "status": "DISPATCH_BLOCKED",
+      "reason": "STOCK_CONFLICT",
+      "states": {
+        "T01": "DONE",
+        "T02": "CONFLICT",
+        "T03": "BLOCKED"
+      },
+      "demo_only": true,
+      "integrity": "HASH_MATCH_NOT_AUTHENTICATED"
+    },
+    "clean": {
+      "case": "ORD-1043-CLEAN",
+      "status": "DISPATCH_ALLOWED",
+      "reason": "VERIFIED_CHAIN",
+      "states": {
+        "T01": "DONE",
+        "T02": "DONE",
+        "T03": "DONE"
+      },
+      "demo_only": true,
+      "integrity": "HASH_MATCH_NOT_AUTHENTICATED"
+    },
+    "kit_zip_available": true
+  }
+}
