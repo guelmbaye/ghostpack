@@ -4,9 +4,11 @@
 
 Recover operational workflows from paper after a system outage, detect contradictory decisions, and identify what needs human review before work can resume.
 
-[Live demo](https://ghostpack.e-ntsi.com) · [Kiroween 2026](https://kiroween.devpost.com/) · [MIT License](LICENSE)
+[Live Demo](https://ghostpack.e-ntsi.com) · [Devpost](https://devpost.com/software/ghostpack) · [Demo Video](https://youtu.be/vmdnzo8TvvM) · [MIT License](LICENSE)
 
 **Kiroween 2026 · Frankenstein category · Built with Kiro**
+
+[![GHOSTPACK — Paper to Proof](docs/images/ghostpack-cover.jpg)](https://youtu.be/vmdnzo8TvvM)
 
 > **Training prototype:** GHOSTPACK demonstrates decision recovery using simulated shipments. It is not a production dispatch authorization system.
 
